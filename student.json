@@ -1,0 +1,22 @@
+[
+    {
+        "name": "uamr",
+        "age": "23",
+        "course": "pyhron"
+    },
+    {
+        "name": "shahzad",
+        "age": "34",
+        "course": "english"
+    },
+    {
+        "name": "ali",
+        "age": "45",
+        "course": "math"
+    },
+    {
+        "name": "umar",
+        "age": "34",
+        "course": "rust"
+    }
+]
